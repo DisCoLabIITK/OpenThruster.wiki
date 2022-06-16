@@ -7,4 +7,7 @@ Propeller before Sanding:
 ![](https://github.com/DisCoLabIITK/OpenThruster/blob/main/Images/3dprintedthrusterpresanding.jpg?raw=true)
 
 Propeller after Sanding:
-![](https://github.com/DisCoLabIITK/OpenThruster/blob/main/Images/propeller.png)
+![](https://github.com/DisCoLabIITK/OpenThruster/blob/main/Images/propeller.png?raw=true)
+
+Motor with inner fixed:
+![]((https://github.com/DisCoLabIITK/OpenThruster/blob/main/Images/motorinner.jpg?raw=true))
