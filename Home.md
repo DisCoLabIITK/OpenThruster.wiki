@@ -5,3 +5,6 @@ Motor Stator sealing with enamel:
 
 Propeller before Sanding:
 ![](https://github.com/DisCoLabIITK/OpenThruster/blob/main/Images/3dprintedthrusterpresanding.jpg?raw=true)
+
+Propeller after Sanding:
+![](https://github.com/DisCoLabIITK/OpenThruster/blob/main/Images/propeller.png)
